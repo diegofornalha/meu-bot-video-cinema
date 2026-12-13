@@ -1,7 +1,18 @@
 # Changelog do Vídeo de cinema
 
-Mesmo formato do CHANGELOG.md da raiz (o do Vídeo cartoon). A versão vale aqui, no `modulos.json` (módulo
-`video-cinema`) e na marca `video-cinema-v<versão>` do git.
+A versão vale aqui, no `modulos.json` (módulo `video-cinema`) e na marca `video-cinema-v<versão>` do git. Até a 0.2.0 o módulo
+morava no repositório [meu-bot-video](https://github.com/diegofornalha/meu-bot-video), em `cinema/`.
+
+## 0.2.1 — 2026-12-13
+
+### Mudou
+- **Repositório próprio**: o Vídeo de cinema passa a morar em `diegofornalha/meu-bot-video-cinema` e se instala colando o link em
+  Módulos › Meus módulos. O id (`video-cinema`), a porta (8873) e a pasta dos dados (`~/.local/share/meu-bot-video/cinema`)
+  são os mesmos: os projetos de antes continuam lá.
+- Para testar sem tocar no Estúdio de verdade, os scripts aceitam `PORTA_DE_TESTE` (outra porta) e `MODULO_DADOS` (outra
+  pasta de dados).
+- O `testar.sh` diz com clareza quando o Blender existe mas não abre sem janela. O resumo do produto que o agente
+  lê (`docs/produto.md`) vem junto no repositório.
 
 ## 0.2.0 — 2026-12-09
 
